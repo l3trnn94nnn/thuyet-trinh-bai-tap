@@ -1,0 +1,1269 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cách mạng tháng Tám 1945 | Historical Archive</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --paper: #f4efe4;
+  --cream: #e9dfcc;
+  --red: #8d2028;
+  --dark: #211c19;
+  --gold: #b68a45;
+  --muted: #766d60;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--paper);
+  color: var(--dark);
+  font-family: 'Be Vietnam Pro', sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--red);
+  color: white;
+}
+
+/* PROGRESS */
+
+.progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 0%;
+  background: var(--gold);
+  z-index: 1000;
+}
+
+/* NAVIGATION */
+
+nav {
+  position: fixed;
+  top: 4px;
+  width: 100%;
+  z-index: 999;
+  padding: 17px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(244,239,228,.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #d8cbb7;
+}
+
+.logo {
+  font-weight: 800;
+  color: var(--red);
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: var(--dark);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--red);
+}
+
+.menu-btn {
+  display: none;
+  border: none;
+  background: none;
+  font-size: 25px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 140px 9% 80px;
+  background:
+  linear-gradient(90deg, rgba(19,16,14,.92), rgba(19,16,14,.38)),
+  url("https://upload.wikimedia.org/wikipedia/commons/a/ae/Rencontre_au_Grand_Op%C3%A9ra_de_Hano%C3%AF_le_17_ao%C3%BBt_1945.jpg")
+  center/cover;
+  color: white;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 850px;
+  position: relative;
+  z-index: 2;
+  animation: appear 1.3s ease;
+}
+
+.eyebrow {
+  color: #e2bb76;
+  letter-spacing: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 8vw, 100px);
+  line-height: 1.08;
+  margin-bottom: 25px;
+}
+
+.hero h1 span {
+  color: #e2bb76;
+}
+
+.hero p {
+  max-width: 600px;
+  color: #e9e1d5;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+.hero-date {
+  margin-top: 35px;
+  display: inline-block;
+  padding: 13px 25px;
+  border: 1px solid #c9a56c;
+  color: #e9c78d;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.scroll-down {
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 11px;
+  letter-spacing: 3px;
+  animation: float 2s infinite;
+}
+
+/* COMMON */
+
+section {
+  padding: 100px 9%;
+}
+
+.section-label {
+  color: var(--red);
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 5vw, 55px);
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.section-desc {
+  color: var(--muted);
+  line-height: 1.9;
+  max-width: 750px;
+  font-size: 15px;
+}
+
+.divider {
+  width: 65px;
+  height: 4px;
+  background: var(--red);
+  margin: 25px 0;
+}
+
+/* INTRO */
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.intro-image img {
+  width: 100%;
+  display: block;
+  filter: sepia(15%);
+  box-shadow: 18px 18px 0 var(--cream);
+}
+
+.caption {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 15px;
+  line-height: 1.7;
+}
+
+.text-block {
+  font-size: 15px;
+  line-height: 2;
+  color: #51483e;
+  margin-top: 20px;
+}
+
+/* FACTS */
+
+.facts {
+  background: var(--dark);
+  color: white;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  text-align: center;
+}
+
+.fact h2 {
+  font-family: 'Playfair Display', serif;
+  color: #dfb46e;
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+.fact p {
+  color: #d4c9b9;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* CONTEXT */
+
+.context {
+  background: #e9dfcc;
+}
+
+.context-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.context-card {
+  background: var(--paper);
+  padding: 35px;
+  border-left: 4px solid var(--red);
+  transition: .3s;
+}
+
+.context-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px #00000012;
+}
+
+.context-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+
+.context-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* TIMELINE */
+
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 60px auto 0;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 18px;
+  top: 0;
+  height: 100%;
+  width: 2px;
+  background: #c9a56c;
+}
+
+.event {
+  position: relative;
+  padding: 0 0 55px 65px;
+}
+
+.event::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--red);
+  border: 4px solid var(--paper);
+  box-shadow: 0 0 0 2px var(--gold);
+}
+
+.event-date {
+  color: var(--red);
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.event h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.event p {
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+/* GALLERY */
+
+.gallery {
+  background: #211c19;
+  color: white;
+}
+
+.gallery .section-label {
+  color: #dfb46e;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  background: #332c26;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  display: block;
+  transition: transform .7s;
+  filter: sepia(15%);
+}
+
+.gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-info {
+  padding: 22px;
+}
+
+.gallery-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.gallery-info p {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #c7bbaa;
+}
+
+/* RESULTS */
+
+.results {
+  background: var(--cream);
+}
+
+.result-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 45px;
+}
+
+.result-card {
+  padding: 30px;
+  background: var(--paper);
+}
+
+.result-number {
+  font-family: 'Playfair Display', serif;
+  color: var(--red);
+  font-size: 38px;
+}
+
+.result-card h3 {
+  font-size: 19px;
+  margin: 12px 0;
+}
+
+.result-card p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* LESSON */
+
+.lesson {
+  background: var(--red);
+  color: white;
+  text-align: center;
+}
+
+.lesson .section-label {
+  color: #edc982;
+}
+
+.lesson blockquote {
+  max-width: 800px;
+  margin: 30px auto;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(25px, 4vw, 42px);
+  line-height: 1.5;
+}
+
+.lesson p {
+  color: #f0d9d3;
+  line-height: 1.9;
+  max-width: 700px;
+  margin: auto;
+  font-size: 14px;
+}
+
+/* SOURCES */
+
+.sources {
+  background: #e9dfcc;
+}
+
+.source-list {
+  margin-top: 30px;
+  display: grid;
+  gap: 15px;
+}
+
+.source-list a {
+  color: var(--red);
+  line-height: 1.7;
+  font-size: 14px;
+  text-decoration: none;
+  border-bottom: 1px solid #cfc1aa;
+  padding-bottom: 12px;
+}
+
+.source-list a:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--dark);
+  color: #d3c5b2;
+  text-align: center;
+  padding: 45px 20px;
+  font-size: 12px;
+  line-height: 2;
+}
+
+footer strong {
+  color: #dfb46e;
+}
+
+/* BUTTONS */
+
+.top-btn, .present-btn {
+  position: fixed;
+  right: 25px;
+  z-index: 900;
+  border: none;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.top-btn {
+  bottom: 25px;
+  background: var(--red);
+  color: white;
+  padding: 14px 18px;
+  border-radius: 50%;
+  display: none;
+}
+
+.present-btn {
+  bottom: 85px;
+  background: var(--gold);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.top-btn:hover, .present-btn:hover {
+  transform: translateY(-4px);
+}
+
+/* ANIMATION */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes appear {
+  from {opacity:0; transform:translateY(30px)}
+  to {opacity:1; transform:translateY(0)}
+}
+
+@keyframes float {
+  0%,100% {transform:translate(-50%,0)}
+  50% {transform:translate(-50%,-10px)}
+}
+
+/* PRESENTATION MODE */
+
+body.presentation nav,
+body.presentation .top-btn,
+body.presentation .present-btn {
+  display: none;
+}
+
+body.presentation section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+body.presentation .hero {
+  min-height: 100vh;
+}
+
+body.presentation .reveal {
+  opacity: 1;
+  transform: none;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:800px) {
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:65px;
+    left:0;
+    width:100%;
+    padding:25px;
+    background:var(--paper);
+    flex-direction:column;
+  }
+
+  .nav-links.active {display:flex}
+  .menu-btn {display:block}
+
+  section {padding:75px 7%}
+
+  .intro, .context-grid,
+  .gallery-grid, .result-list {
+    grid-template-columns:1fr;
+  }
+
+  .facts {
+    grid-template-columns:1fr;
+    gap:45px;
+  }
+
+  .hero {padding-left:7%}
+
+  .gallery-item img {height:250px}
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *, *::before, *::after {
+    scroll-behavior:auto !important;
+    animation:none !important;
+    transition:none !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="progress" id="progress"></div>
+
+<nav>
+  <div class="logo">HISTORICAL ARCHIVE</div>
+
+  <div class="nav-links" id="navLinks">
+    <a href="#intro">Giới thiệu</a>
+    <a href="#context">Bối cảnh</a>
+    <a href="#timeline">Diễn biến</a>
+    <a href="#gallery">Hình ảnh</a>
+    <a href="#results">Ý nghĩa</a>
+    <a href="#sources">Tài liệu</a>
+  </div>
+
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">VIETNAM HISTORY · 1945</div>
+
+    <h1>CÁCH MẠNG<br>THÁNG <span>TÁM</span></h1>
+
+    <p>
+      Mùa thu năm 1945, nhân dân Việt Nam đã đứng lên
+      giành chính quyền trên phạm vi cả nước,
+      mở ra bước ngoặt quan trọng trong lịch sử dân tộc.
+    </p>
+
+    <div class="hero-date">
+      19.08.1945 — 30.08.1945
+    </div>
+  </div>
+
+  <div class="scroll-down">SCROLL TO EXPLORE ↓</div>
+</header>
+
+<!-- INTRO -->
+
+<section id="intro">
+  <div class="intro reveal">
+
+    <div>
+      <div class="section-label">01 — GIỚI THIỆU</div>
+
+      <h2 class="section-title">
+        Một mùa thu<br>lịch sử
+      </h2>
+
+      <div class="divider"></div>
+
+      <p class="text-block">
+        Cách mạng tháng Tám năm 1945 là cuộc tổng khởi nghĩa
+        giành chính quyền của nhân dân Việt Nam dưới sự lãnh đạo
+        của Đảng Cộng sản Đông Dương và Mặt trận Việt Minh.
+      </p>
+
+      <p class="text-block">
+        Thắng lợi diễn ra trong bối cảnh Chiến tranh thế giới
+        thứ hai kết thúc, phát xít Nhật đầu hàng Đồng minh.
+        Đây là thời cơ thuận lợi để nhân dân Việt Nam đứng lên
+        giành độc lập và chính quyền.
+      </p>
+
+      <p class="text-block">
+        Cuộc tổng khởi nghĩa diễn ra nhanh chóng trong tháng
+        8 năm 1945, dẫn tới sự ra đời của nước Việt Nam
+        Dân chủ Cộng hòa.
+      </p>
+    </div>
+
+    <div class="intro-image">
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/c/cd/M%C3%ADt_tinh_ch%C3%A0o_m%E1%BB%ABng_C%C3%A1ch_m%E1%BA%A1ng_Th%C3%A1ng_T%C3%A1m_n%C4%83m_1945_th%C3%A0nh_c%C3%B4ng_t%E1%BA%A1i_Nh%C3%A0_h%C3%A1t_L%E1%BB%9Bn_H%C3%A0_N%E1%BB%99i.jpg"
+        alt="Cuộc mít tinh tại Nhà hát Lớn Hà Nội năm 1945"
+        loading="lazy">
+
+      <div class="caption">
+        Ảnh tư liệu: Mít tinh chào mừng Cách mạng tháng Tám
+        tại Nhà hát Lớn Hà Nội.
+        Nguồn: Wikimedia Commons.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FACTS -->
+
+<section class="facts">
+  <div class="fact reveal">
+    <h2>1945</h2>
+    <p>Năm diễn ra<br>cuộc cách mạng</p>
+  </div>
+
+  <div class="fact reveal">
+    <h2>19/8</h2>
+    <p>Ngày khởi nghĩa<br>giành chính quyền thắng lợi ở Hà Nội</p>
+  </div>
+
+  <div class="fact reveal">
+    <h2>2/9</h2>
+    <p>Ngày Tuyên ngôn Độc lập<br>được công bố</p>
+  </div>
+</section>
+
+<!-- CONTEXT -->
+
+<section class="context" id="context">
+
+  <div class="reveal">
+    <div class="section-label">02 — BỐI CẢNH LỊCH SỬ</div>
+
+    <h2 class="section-title">
+      Vì sao cuộc cách mạng<br>nổ ra vào năm 1945?
+    </h2>
+
+    <p class="section-desc">
+      Sự kết hợp giữa tình hình thế giới và những chuyển biến
+      trong nước đã tạo nên thời cơ thuận lợi cho cuộc tổng khởi nghĩa.
+    </p>
+  </div>
+
+  <div class="context-grid">
+
+    <div class="context-card reveal">
+      <h3>01. Tình hình thế giới</h3>
+
+      <p>
+        Chiến tranh thế giới thứ hai bước vào giai đoạn kết thúc.
+        Ngày 9/5/1945, Đức Quốc xã đầu hàng Đồng minh.
+        Ngày 14/8/1945, Nhật tuyên bố chấp nhận đầu hàng Đồng minh.
+        Cục diện thế giới thay đổi nhanh chóng.
+      </p>
+    </div>
+
+    <div class="context-card reveal">
+      <h3>02. Tình hình trong nước</h3>
+
+      <p>
+        Sau cuộc đảo chính Pháp ngày 9/3/1945,
+        Nhật nắm quyền thống trị trực tiếp ở Đông Dương.
+        Phong trào kháng Nhật cứu nước phát triển mạnh,
+        lực lượng cách mạng được chuẩn bị và mở rộng.
+      </p>
+    </div>
+
+    <div class="context-card reveal">
+      <h3>03. Thời cơ cách mạng</h3>
+
+      <p>
+        Khi Nhật đầu hàng, bộ máy chính quyền thân Nhật
+        rơi vào tình trạng khủng hoảng.
+        Quân Đồng minh chưa vào Đông Dương giải giáp quân Nhật.
+        Thời cơ giành chính quyền xuất hiện.
+      </p>
+    </div>
+
+    <div class="context-card reveal">
+      <h3>04. Sự chuẩn bị</h3>
+
+      <p>
+        Mặt trận Việt Minh được thành lập từ năm 1941.
+        Lực lượng chính trị, lực lượng vũ trang và căn cứ địa
+        cách mạng từng bước được xây dựng,
+        tạo cơ sở cho cuộc tổng khởi nghĩa.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- TIMELINE -->
+
+<section id="timeline">
+
+  <div class="reveal">
+    <div class="section-label">03 — DIỄN BIẾN</div>
+
+    <h2 class="section-title">
+      Những ngày tháng<br>không thể quên
+    </h2>
+
+    <p class="section-desc">
+      Các mốc tiêu biểu trong quá trình Tổng khởi nghĩa
+      tháng Tám năm 1945.
+    </p>
+  </div>
+
+  <div class="timeline">
+
+    <div class="event reveal">
+      <div class="event-date">13/08/1945</div>
+
+      <h3>Phát lệnh Tổng khởi nghĩa</h3>
+
+      <p>
+        Ủy ban Khởi nghĩa toàn quốc được thành lập
+        và ban bố Quân lệnh số 1, phát động Tổng khởi nghĩa
+        giành chính quyền trong cả nước.
+      </p>
+    </div>
+
+    <div class="event reveal">
+      <div class="event-date">16 – 17/08/1945</div>
+
+      <h3>Quốc dân Đại hội tại Tân Trào</h3>
+
+      <p>
+        Quốc dân Đại hội họp tại Tân Trào (Tuyên Quang),
+        tán thành chủ trương Tổng khởi nghĩa,
+        thông qua những chính sách lớn của Việt Minh
+        và thành lập Ủy ban Dân tộc giải phóng Việt Nam.
+      </p>
+    </div>
+
+    <div class="event reveal">
+      <div class="event-date">19/08/1945</div>
+
+      <h3>Khởi nghĩa thắng lợi ở Hà Nội</h3>
+
+      <p>
+        Cuộc mít tinh tại Nhà hát Lớn chuyển thành
+        cuộc biểu tình, tuần hành giành chính quyền.
+        Khởi nghĩa ở Hà Nội giành thắng lợi.
+      </p>
+    </div>
+
+    <div class="event reveal">
+      <div class="event-date">23/08/1945</div>
+
+      <h3>Khởi nghĩa thắng lợi ở Huế</h3>
+
+      <p>
+        Nhân dân Huế nổi dậy giành chính quyền.
+        Đây là một trong những trung tâm chính trị
+        quan trọng của chế độ phong kiến lúc bấy giờ.
+      </p>
+    </div>
+
+    <div class="event reveal">
+      <div class="event-date">25/08/1945</div>
+
+      <h3>Khởi nghĩa thắng lợi ở Sài Gòn</h3>
+
+      <p>
+        Nhân dân Sài Gòn và nhiều địa phương Nam Bộ
+        giành chính quyền, góp phần hoàn thành
+        thắng lợi Tổng khởi nghĩa trên phạm vi cả nước.
+      </p>
+    </div>
+
+    <div class="event reveal">
+      <div class="event-date">30/08/1945</div>
+
+      <h3>Vua Bảo Đại thoái vị</h3>
+
+      <p>
+        Vua Bảo Đại tuyên bố thoái vị tại Huế,
+        chế độ quân chủ ở Việt Nam chấm dứt.
+      </p>
+    </div>
+
+    <div class="event reveal">
+      <div class="event-date">02/09/1945</div>
+
+      <h3>Tuyên ngôn Độc lập</h3>
+
+      <p>
+        Tại Quảng trường Ba Đình, Hà Nội,
+        Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập,
+        khai sinh nước Việt Nam Dân chủ Cộng hòa.
+        Đây là dấu mốc tiếp nối và khẳng định thành quả
+        của Cách mạng tháng Tám.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+  <div class="reveal">
+    <div class="section-label">04 — TƯ LIỆU HÌNH ẢNH</div>
+
+    <h2 class="section-title">
+      Lịch sử qua<br>những bức ảnh
+    </h2>
+
+    <p class="section-desc">
+      Những hình ảnh tư liệu ghi lại không khí và
+      các dấu mốc quan trọng của mùa thu năm 1945.
+    </p>
+  </div>
+
+  <div class="gallery-grid">
+
+    <div class="gallery-item reveal">
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Rencontre_au_Grand_Op%C3%A9ra_de_Hano%C3%AF_le_17_ao%C3%BBt_1945.jpg"
+        alt="Cuộc tập hợp tại Nhà hát Lớn Hà Nội năm 1945"
+        loading="lazy">
+
+      <div class="gallery-info">
+        <h3>Không khí cách mạng tại Hà Nội</h3>
+        <p>
+          Hình ảnh tư liệu về cuộc tập hợp tại Nhà hát Lớn
+          Hà Nội tháng 8/1945.
+          Nguồn: Wikimedia Commons.
+        </p>
+      </div>
+    </div>
+
+    <div class="gallery-item reveal">
+      <img
+        src="https://danviet.ex-cdn.com/files/f1/2020/8/19/3-1597785379298954153482.jpg"
+        alt="Nhân dân tập hợp tại Hà Nội ngày 19 tháng 8 năm 1945"
+        loading="lazy">
+
+      <div class="gallery-info">
+        <h3>Ngày 19 tháng 8 năm 1945</h3>
+        <p>
+          Hình ảnh cuộc tập hợp đông đảo của nhân dân
+          tại Hà Nội trong ngày khởi nghĩa.
+          Nguồn: Báo Dân Việt.
+        </p>
+      </div>
+    </div>
+
+    <div class="gallery-item reveal">
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/c/cd/M%C3%ADt_tinh_ch%C3%A0o_m%E1%BB%ABng_C%C3%A1ch_m%E1%BA%A1ng_Th%C3%A1ng_T%C3%A1m_n%C4%83m_1945_th%C3%A0nh_c%C3%B4ng_t%E1%BA%A1i_Nh%C3%A0_h%C3%A1t_L%E1%BB%9Bn_H%C3%A0_N%E1%BB%99i.jpg"
+        alt="Mít tinh tại Nhà hát Lớn"
+        loading="lazy">
+
+      <div class="gallery-info">
+        <h3>Niềm vui ngày thắng lợi</h3>
+        <p>
+          Mít tinh chào mừng Cách mạng tháng Tám
+          tại Nhà hát Lớn Hà Nội.
+          Nguồn: Wikimedia Commons.
+        </p>
+      </div>
+    </div>
+
+    <div class="gallery-item reveal">
+      <img
+        src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/To%C3%A0n_c%E1%BA%A3nh_l%E1%BB%85_%C4%91%C3%A0i_t%E1%BA%A1i_Qu%E1%BA%A3ng_tr%C6%B0%E1%BB%9Dng_Ba_%C4%90%C3%ACnh_-_H%C3%A0_N%E1%BB%99i%2C_ng%C3%A0y_02-09-1945.jpg/960px-To%C3%A0n_c%E1%BA%A3nh_l%E1%BB%85_%C4%91%C3%A0i_t%E1%BA%A1i_Qu%E1%BA%A3ng_tr%C6%B0%E1%BB%9Dng_Ba_%C4%90%C3%ACnh_-_H%C3%A0_N%E1%BB%99i%2C_ng%C3%A0y_02-09-1945.jpg"
+        alt="Lễ đài Quảng trường Ba Đình ngày 2 tháng 9 năm 1945"
+        loading="lazy">
+
+      <div class="gallery-info">
+        <h3>Quảng trường Ba Đình, 2/9/1945</h3>
+        <p>
+          Toàn cảnh lễ đài tại Quảng trường Ba Đình
+          trong ngày công bố Tuyên ngôn Độc lập.
+          Nguồn: Trung tâm Lưu trữ quốc gia III,
+          qua Wikimedia Commons.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- RESULTS -->
+
+<section class="results" id="results">
+
+  <div class="reveal">
+    <div class="section-label">05 — KẾT QUẢ VÀ Ý NGHĨA</div>
+
+    <h2 class="section-title">
+      Bước ngoặt của<br>lịch sử dân tộc
+    </h2>
+
+    <p class="section-desc">
+      Thắng lợi của Cách mạng tháng Tám năm 1945
+      đã tạo ra những thay đổi sâu sắc đối với Việt Nam.
+    </p>
+  </div>
+
+  <div class="result-list">
+
+    <div class="result-card reveal">
+      <div class="result-number">01</div>
+
+      <h3>Giành chính quyền</h3>
+
+      <p>
+        Nhân dân Việt Nam giành chính quyền trên phạm vi
+        cả nước, chấm dứt ách thống trị của chế độ thực dân,
+        phát xít và chế độ quân chủ.
+      </p>
+    </div>
+
+    <div class="result-card reveal">
+      <div class="result-number">02</div>
+
+      <h3>Thành lập nhà nước mới</h3>
+
+      <p>
+        Ngày 2/9/1945, nước Việt Nam Dân chủ Cộng hòa
+        ra đời, đánh dấu sự thành lập nhà nước mới
+        của nhân dân Việt Nam.
+      </p>
+    </div>
+
+    <div class="result-card reveal">
+      <div class="result-number">03</div>
+
+      <h3>Mở ra kỷ nguyên độc lập</h3>
+
+      <p>
+        Việt Nam bước vào kỷ nguyên độc lập,
+        tự do; nhân dân trở thành người làm chủ
+        đất nước và vận mệnh dân tộc.
+      </p>
+    </div>
+
+    <div class="result-card reveal">
+      <div class="result-number">04</div>
+
+      <h3>Cổ vũ phong trào giải phóng dân tộc</h3>
+
+      <p>
+        Thắng lợi của cách mạng góp phần cổ vũ
+        phong trào đấu tranh giành độc lập
+        của các dân tộc thuộc địa trên thế giới.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- LESSON -->
+
+<section class="lesson">
+  <div class="reveal">
+    <div class="section-label">06 — BÀI HỌC LỊCH SỬ</div>
+
+    <h2 class="section-title">
+      Giá trị còn lại
+      <br>của một mùa thu
+    </h2>
+
+    <blockquote>
+      "Đoàn kết, chuẩn bị chu đáo và
+      nắm bắt đúng thời cơ là những
+      bài học quan trọng từ lịch sử."
+    </blockquote>
+
+    <p>
+      Qua Cách mạng tháng Tám năm 1945,
+      chúng ta hiểu rõ hơn vai trò của sức mạnh đoàn kết
+      toàn dân tộc, sự chuẩn bị lâu dài và khả năng
+      nắm bắt thời cơ trong những bước ngoặt lịch sử.
+    </p>
+  </div>
+</section>
+
+<!-- SOURCES -->
+
+<section class="sources" id="sources">
+
+  <div class="reveal">
+    <div class="section-label">07 — NGUỒN THAM KHẢO</div>
+
+    <h2 class="section-title">
+      Tài liệu và<br>nguồn tư liệu
+    </h2>
+
+    <p class="section-desc">
+      Nội dung được tổng hợp và diễn đạt lại từ
+      các nguồn tư liệu lịch sử. Hình ảnh được dẫn nguồn
+      riêng để người đọc có thể kiểm tra xuất xứ.
+    </p>
+  </div>
+
+  <div class="source-list reveal">
+
+    <a href="https://moha.gov.vn/tin-tuc/---oid57477"
+       target="_blank" rel="noopener">
+      01. Bộ Nội vụ — Cách mạng tháng Tám năm 1945:
+      Sự kiện vĩ đại trong lịch sử dân tộc Việt Nam.
+    </a>
+
+    <a href="https://hatinh.gov.vn/vi/page/du-lich/bai-viet/A4FC6385-4C50-43B5-8F56-D60DDA368DEF"
+       target="_blank" rel="noopener">
+      02. Cổng thông tin điện tử tỉnh Hà Tĩnh —
+      Cách mạng tháng Tám năm 1945.
+    </a>
+
+    <a href="https://commons.wikimedia.org/wiki/Category:August_Revolution"
+       target="_blank" rel="noopener">
+      03. Wikimedia Commons — August Revolution:
+      Bộ sưu tập ảnh tư liệu lịch sử.
+    </a>
+
+    <a href="https://danviet.vn/nhung-hinh-anh-lich-su-ve-cach-mang-thang-tam-1945-o-ha-noi-20200819041937646-d904335.html"
+       target="_blank" rel="noopener">
+      04. Báo Dân Việt — Những hình ảnh lịch sử
+      về Cách mạng tháng Tám năm 1945 ở Hà Nội.
+    </a>
+
+    <a href="https://congbao.cdnchinhphu.vn/CongBaoCP/CongBao/2022/8/37662/41484-1-673-674.pdf"
+       target="_blank" rel="noopener">
+      05. Công báo Chính phủ — Chương trình giáo dục
+      phổ thông môn Lịch sử, yêu cầu cần đạt về Cách mạng tháng Tám.
+    </a>
+
+  </div>
+
+  <p class="caption">
+    Lưu ý: Ảnh tư liệu thuộc các nguồn cung cấp tương ứng.
+    Hãy kiểm tra giấy phép và điều kiện ghi công của từng ảnh
+    nếu sử dụng lại ngoài mục đích học tập.
+  </p>
+
+</section>
+
+<footer>
+  <strong>HISTORICAL ARCHIVE · VIETNAM 1945</strong>
+
+  <p>
+    Bài thuyết trình môn Lịch sử 10
+    <br>
+    Chủ đề: Cách mạng tháng Tám năm 1945
+    <br><br>
+    "Lịch sử không chỉ là những gì đã qua,
+    mà còn là bài học cho tương lai."
+  </p>
+</footer>
+
+<button class="present-btn" onclick="togglePresentation()">
+  ⛶ Trình chiếu
+</button>
+
+<button class="top-btn" id="topBtn" onclick="goTop()">
+  ↑
+</button>
+
+<script>
+
+// MOBILE MENU
+
+function toggleMenu() {
+  document.getElementById('navLinks')
+    .classList.toggle('active');
+}
+
+// SCROLL PROGRESS
+
+window.addEventListener('scroll', () => {
+
+  const scrollTop = document.documentElement.scrollTop;
+
+  const height =
+    document.documentElement.scrollHeight -
+    document.documentElement.clientHeight;
+
+  document.getElementById('progress').style.width =
+    (scrollTop / height * 100) + '%';
+
+  document.getElementById('topBtn').style.display =
+    scrollTop > 500 ? 'block' : 'none';
+
+});
+
+// SCROLL REVEAL
+
+const observer = new IntersectionObserver((entries) => {
+
+  entries.forEach(entry => {
+
+    if (entry.isIntersecting) {
+
+      entry.target.classList.add('show');
+
+      observer.unobserve(entry.target);
+
+    }
+
+  });
+
+}, {
+  threshold: 0.12
+});
+
+document.querySelectorAll('.reveal').forEach(el => {
+  observer.observe(el);
+});
+
+// TOP BUTTON
+
+function goTop() {
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
+}
+
+// PRESENTATION MODE
+
+function togglePresentation() {
+
+  document.body.classList.toggle('presentation');
+
+  const active =
+    document.body.classList.contains('presentation');
+
+  document.querySelector('.present-btn').innerText =
+    active ? '✕ Thoát trình chiếu' : '⛶ Trình chiếu';
+
+}
+
+// CLOSE MOBILE MENU
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+
+  link.addEventListener('click', () => {
+
+    document.getElementById('navLinks')
+      .classList.remove('active');
+
+  });
+
+});
+
+</script>
+
+</body>
+</html>
